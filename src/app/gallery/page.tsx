@@ -20,6 +20,8 @@ export default function GalleryPage() {
         headlineLeading={galleryPageContent.headlineLeading}
         headlineAccent={galleryPageContent.headlineAccent}
         description={galleryPageContent.description}
+        backgroundImage={galleryPageContent.bannerImage}
+        backgroundImageAlt={galleryPageContent.bannerImageAlt}
       />
       <section className="bg-surface">
         <GalleryGrid />

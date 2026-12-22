@@ -22,6 +22,8 @@ export default function ContactPage() {
         headlineLeading={contactPageContent.headlineLeading}
         headlineAccent={contactPageContent.headlineAccent}
         description={contactPageContent.description}
+        backgroundImage={contactPageContent.bannerImage}
+        backgroundImageAlt={contactPageContent.bannerImageAlt}
       />
 
       <section className="bg-surface py-12 lg:py-20">

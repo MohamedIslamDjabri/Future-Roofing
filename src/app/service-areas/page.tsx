@@ -29,6 +29,8 @@ export default function ServiceAreasPage() {
         headlineLeading={serviceAreasPageContent.headlineLeading}
         headlineAccent={serviceAreasPageContent.headlineAccent}
         description={serviceAreasPageContent.description}
+        backgroundImage={serviceAreasPageContent.bannerImage}
+        backgroundImageAlt={serviceAreasPageContent.bannerImageAlt}
       />
 
       <section className="bg-surface py-14 lg:py-20">

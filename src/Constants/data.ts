@@ -539,6 +539,8 @@ export const galleryPageContent = {
   previousImageLabel: "Previous image",
   nextImageLabel: "Next image",
   viewServiceLabel: "View Related Service",
+  bannerImage: "/images/roof-replacement-semi-detached.png",
+  bannerImageAlt: "Completed semi-detached home with crisp interlocking tiled roof in Cardiff",
 };
 
 export const galleryCategories: GalleryCategory[] = [
@@ -765,6 +767,8 @@ export const serviceAreasPageContent = {
   quotePromptHeading: "Need a Roofer in Cardiff?",
   quotePromptText:
     "Share your Cardiff postcode and project details to request a free, no-obligation in-person inspection.",
+  bannerImage: "/images/welsh-slate-roof-cardiff.png",
+  bannerImageAlt: "Traditional Cardiff stone property street scene with natural Welsh slate roof",
 };
 
 export const contactPageContent = {
@@ -779,6 +783,8 @@ export const contactPageContent = {
   emailLabel: "Email",
   locationLabel: "Location & Service Area",
   hoursLabel: "Opening Hours",
+  bannerImage: "/images/ridge-tile-lead-flashing-repair.png",
+  bannerImageAlt: "Close-up of pitched tiled roofline, ridge tiles, and lead chimney flashing",
 };
 
 export const quoteFormLabels: QuoteFormLabels = {
