@@ -1,0 +1,6 @@
+{
+  "name": "Future Roofing Ltd",
+  "description": "Official multi-page website for Future Roofing Ltd — trusted roofing, roof repairs, guttering, and fascia & soffit specialists in Cardiff, UK, featuring an interactive AI chat and voice booking assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

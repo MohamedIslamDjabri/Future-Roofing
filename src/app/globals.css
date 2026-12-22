@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #474751;
+  --color-on-navy: #FFFFFF;
+  --color-navy-surface: #2F3039;
+  --color-on-navy-surface: #F1EFFC;
+  --color-navy-muted: #C7C5D1;
+  --color-accent: #ab6946;
+  --color-accent-hover: #965736;
+  --color-on-accent: #FFFFFF;
+  --color-accent-ink: #0B0C10;
+  --color-accent-text: #8B4F2E;
+  --color-accent-bright: #FFB691;
+  --color-on-accent-bright: #1A1B24;
+  --color-accent-soft: #FFEDE6;
+  --color-on-accent-soft: #522205;
+  --color-surface: #FFFFFF;
+  --color-surface-low: #F6F3F5;
+  --color-surface-mid: #F0EDEF;
+  --color-surface-high: #EAE7E9;
+  --color-ink: #1B1B1D;
+  --color-ink-muted: #45474C;
+  --color-outline-soft: #C5C6CD;
+  --color-outline-strong: #75777D;
+  --color-danger: #BA1A1A;
+  --color-danger-soft: #FFDAD6;
+  --color-danger-ink: #93000A;
+
+  --font-display: var(--font-red-hat-text), "Red Hat Text", sans-serif;
+  --font-body: var(--font-instrument-sans), "Instrument Sans", sans-serif;
+  --font-mono: var(--font-red-hat-mono), "Red Hat Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #1B1B1D;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes heroAmbientZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-hero-zoom {
+  animation: heroAmbientZoom 22s ease-out forwards;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom,
+  .animate-float-gentle {
+    animation: none;
+  }
+}
